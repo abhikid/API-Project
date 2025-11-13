@@ -4,7 +4,7 @@ import PizzaCard from '../components/PizzaCard';
 import type { Pizza } from '../components/PizzaCard';
 
 
-const STATUS_PIZZA_BASE = 'https://api.status.pizza';
+const STATUS_PIZZA_BASE = 'http://localhost:4000';
 
 const HomePage = () => {
   const [pizzas, setPizzas] = useState<Pizza[]>([]);
